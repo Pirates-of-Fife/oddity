@@ -291,6 +291,16 @@ func respawn_player() -> void:
 		get_node("AbyssalTunnel").queue_free()
 		get_node("AbyssalAmbiance").queue_free()
 		abyss_entered = false
+		
+	caretaker.save()
+	
+	await get_tree().create_timer(0.5).timeout
+	
+	for node : Node in get_tree().get_nodes_in_group("Starship"):
+		if node != player.control_entity:
+			node.queue_free()
+
+	await get_tree().create_timer(0.5).timeout
 
 	var player_body : Creature = player.respawn_body.instantiate()
 	player.reparent(self)
