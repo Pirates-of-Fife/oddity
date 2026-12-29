@@ -1,4 +1,4 @@
-[gd_resource type="SpriteFrames" load_steps=64 format=3 uid="uid://cvwdb4uuae564"]
+[gd_resource type="SpriteFrames" load_steps=58 format=3 uid="uid://cvwdb4uuae564"]
 
 [ext_resource type="Texture2D" uid="uid://bqhnkbew4nd6c" path="res://classes/creature/humanoid/Mina/sprites/clothed-fall/MinaFall1.png" id="1_h6kec"]
 [ext_resource type="Texture2D" uid="uid://do2t1fp85j6bs" path="res://classes/creature/humanoid/Mina/sprites/clothed-fall/MinaFall2.png" id="2_gjq0f"]
@@ -6,12 +6,6 @@
 [ext_resource type="Texture2D" uid="uid://dxhb2g0vnttqx" path="res://classes/creature/humanoid/Mina/sprites/clothed-fall/MinaFall4.png" id="4_blh2n"]
 [ext_resource type="Texture2D" uid="uid://rpdhv2ppsrwt" path="res://classes/creature/humanoid/Mina/sprites/clothed-fall/MinaFall5.png" id="5_ihy7m"]
 [ext_resource type="Texture2D" uid="uid://d18507o8uo53p" path="res://classes/creature/humanoid/Mina/sprites/clothed-fall/MinaFall6.png" id="6_0sill"]
-[ext_resource type="Texture2D" uid="uid://boephxk7x7c86" path="res://classes/creature/humanoid/Mina/sprites/clothed-fall/MinaFall7.png" id="7_gjxm4"]
-[ext_resource type="Texture2D" uid="uid://bef6w8h8px25r" path="res://classes/creature/humanoid/Mina/sprites/clothed-fall/MinaFall8.png" id="8_2xawu"]
-[ext_resource type="Texture2D" uid="uid://dxobybuhy76w2" path="res://classes/creature/humanoid/Mina/sprites/clothed-fall/MinaFall9.png" id="9_m7c46"]
-[ext_resource type="Texture2D" uid="uid://c00ie0okg0ccf" path="res://classes/creature/humanoid/Mina/sprites/clothed-fall/MinaFall10.png" id="10_lf6s4"]
-[ext_resource type="Texture2D" uid="uid://dsehb20la8gos" path="res://classes/creature/humanoid/Mina/sprites/clothed-fall/MinaFall11.png" id="11_ixdwn"]
-[ext_resource type="Texture2D" uid="uid://c7qsf78vypwup" path="res://classes/creature/humanoid/Mina/sprites/clothed-fall/MinaFall12.png" id="12_de0ut"]
 [ext_resource type="Texture2D" uid="uid://cuotemhhrawxf" path="res://classes/creature/humanoid/Mina/sprites/suit-fall/MinaFallSuit1.png" id="13_sybkv"]
 [ext_resource type="Texture2D" uid="uid://146m05ummscr" path="res://classes/creature/humanoid/Mina/sprites/suit-fall/MinaFallSuit2.png" id="14_8eh3q"]
 [ext_resource type="Texture2D" uid="uid://bhxc4giba27n6" path="res://classes/creature/humanoid/Mina/sprites/suit-fall/MinaFallSuit3.png" id="15_5bpma"]
@@ -84,24 +78,6 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("6_0sill")
-}, {
-"duration": 1.0,
-"texture": ExtResource("7_gjxm4")
-}, {
-"duration": 1.0,
-"texture": ExtResource("8_2xawu")
-}, {
-"duration": 1.0,
-"texture": ExtResource("9_m7c46")
-}, {
-"duration": 1.0,
-"texture": ExtResource("10_lf6s4")
-}, {
-"duration": 1.0,
-"texture": ExtResource("11_ixdwn")
-}, {
-"duration": 1.0,
-"texture": ExtResource("12_de0ut")
 }],
 "loop": true,
 "name": &"fallAtmo",
